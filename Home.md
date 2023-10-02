@@ -1,6 +1,6 @@
 Welcome to the FixIt-Reparos wiki!
 
-**# FixIt Reparos**
+### ** FixIt Reparos**
 
 Uma pequena introdução ao projeto de Análise e Modelação Dados
 
