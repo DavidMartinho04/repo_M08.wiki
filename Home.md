@@ -4,7 +4,7 @@ Welcome to the Fix It Reparações wiki!
 
 O propósito do projeto é desenvolver uma solução que se baseie na matéria de análise e modelação de software. 
 
-Será utilizado um sistema para gerir os pedidos de manutenção da empresa Fix It Reparações.
+Será utilizado um sistema para gerir os serviços de manutenção da empresa Fix It Reparações.
 
 ![](https://www.bossobras.pt/wp-content/uploads/2022/01/obras-23.jpg) 
 
