@@ -11,3 +11,7 @@ Será utilizado um sistema para gerir os pedidos de manutenção da empresa Fix 
 A wiki consiste em várias sprints, das quais:
 
 Sprint 1 - [Visão do Produto](https://github.com/ONTheBankz/repo_M08/wiki/SP01.-Vis%C3%A3o-do-Produto)
+
+## **Notas:**
+
+Os diagramas UML foram criados com o [Visual Paradigm](https://www.visual-paradigm.com/).
