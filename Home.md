@@ -1,8 +1,8 @@
-Welcome to the FixIt-Reparos wiki!
+Welcome to the FixIt Reparações wiki!
 
 # **Fix It Reparações**
 
-O propósito do projeto é desenvolver uma solução que se baseie na matéria de análise de software. 
+O propósito do projeto é desenvolver uma solução que se baseie na matéria de análise e modelação de software. 
 
 Será utilizado um sistema para gerir os pedidos de manutenção da empresa Fix It Reparações.
 
