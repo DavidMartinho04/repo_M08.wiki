@@ -1,4 +1,4 @@
-Welcome to the FixIt Reparações wiki!
+Welcome to the Fix It Reparações wiki!
 
 # **Fix It Reparações**
 
