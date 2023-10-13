@@ -3,7 +3,7 @@ Welcome to the Fix It Reparações wiki!
 # **Fix It Reparações**
 
 O propósito deste projeto é identificar, analisar e especificar os requisitos para o desenvolvimento de um sistema de
-software, incluindo a modelação e a implementação parcial do mesmo
+software, incluindo a modelação e a implementação parcial do mesmo.
 
 Será utilizado um sistema para gerir os serviços de manutenção de imóveis chamado "Fix It Reparações".
 
