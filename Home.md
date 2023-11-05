@@ -15,7 +15,7 @@ Sprint 1 - [Visão do Produto](https://github.com/ONTheBankz/repo_M08/wiki/SP01.
 
 Sprint 2 - [Definição do Negócio](https://github.com/ONTheBankz/repo_M08/wiki/SP02.-Defini%C3%A7%C3%A3o-do-Neg%C3%B3cio)
 
-Sprint 3 - [Definição dos requisitos](https://github.com/ONTheBankz/repo_M08/wiki/SP02.-Defini%C3%A7%C3%A3o-dos-Requisitos)
+Sprint 3 - [Definição dos requisitos](https://github.com/ONTheBankz/repo_M08/wiki/SP03.-Defini%C3%A7%C3%A3o-dos-Requisitos)
 
 ## **Notas:**
 
