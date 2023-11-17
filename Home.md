@@ -17,7 +17,7 @@ Sprint 2 - [Definição do Negócio](https://github.com/ONTheBankz/repo_M08/wiki
 
 Sprint 3 - [Definição dos Requisitos](https://github.com/ONTheBankz/repo_M08/wiki/SP03.-Defini%C3%A7%C3%A3o-dos-Requisitos)
 
-Sprint 4 - [Planeamento Inicial](https://github.com/ONTheBankz/repo_M08/wiki/SP04.-Planeamento-Inicial-do-Projeto)
+Sprint 4 - [Planeamento Inicial](https://github.com/ONTheBankz/repo_M08/wiki/SP04.-Planeamento-do-Projeto)
 
 ## **Notas:**
 
