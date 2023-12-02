@@ -19,6 +19,8 @@ Sprint 3 - [Definição dos Requisitos](https://github.com/ONTheBankz/repo_M08/w
 
 Sprint 4 - [Planeamento do Projeto](https://github.com/ONTheBankz/repo_M08/wiki/SP04.-Planeamento-do-Projeto)
 
+Sprint 5 - [Sprint Dev I](https://github.com/ONTheBankz/repo_M08/wiki/SP04.-Sprint-Dev-I)
+
 ## **Notas:**
 
 Os diagramas UML foram criados com o [Visual Paradigm](https://www.visual-paradigm.com/).
