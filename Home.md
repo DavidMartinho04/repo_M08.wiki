@@ -7,7 +7,7 @@ software, incluindo a modelação e a implementação parcial do mesmo.
 
 Será utilizado um sistema para gerir os serviços de manutenção de imóveis chamado "Fix It Reparações".
 
-![](https://www.bossobras.pt/wp-content/uploads/2022/01/obras-23.jpg) 
+![Logo](https://www.bossobras.pt/wp-content/uploads/2022/01/obras-23.jpg) 
 
 A wiki consiste em várias sprints, das quais:
 
