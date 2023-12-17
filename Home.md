@@ -21,6 +21,8 @@ Sprint 4 - [Planeamento do Projeto](https://github.com/ONTheBankz/repo_M08/wiki/
 
 Sprint 5 - [Sprint Dev I](https://github.com/ONTheBankz/repo_M08/wiki/SP05.-Dev-Sprint-I)
 
+Sprint 6 - [Sprint Dev II](https://github.com/ONTheBankz/repo_M08/wiki/SP06.-Dev-Sprint-II)
+
 ## **Notas:**
 
 Os diagramas UML foram criados com o [Visual Paradigm](https://www.visual-paradigm.com/).
