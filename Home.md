@@ -23,6 +23,8 @@ Sprint 5 - [Sprint Dev I](https://github.com/ONTheBankz/repo_M08/wiki/SP05.-Dev-
 
 Sprint 6 - [Sprint Dev II](https://github.com/ONTheBankz/repo_M08/wiki/SP06.-Dev-Sprint-II)
 
+Sprint 7 - [Sprint Dev III](https://github.com/ONTheBankz/repo_M08/wiki/SP07.-Dev-Sprint-III)
+
 ## **Notas:**
 
 Os diagramas UML foram criados com o [Visual Paradigm](https://www.visual-paradigm.com/).
